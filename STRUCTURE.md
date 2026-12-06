@@ -31,9 +31,11 @@ peaceful-8/
 │ │ └── TASKS.md
 │ │
 │ └── adr/
-│ ├── 0001-engine-independent.md
-│ ├── 0002-typescript-strict.md
-│ └── ...
+│     ├── 0001-design-guidelines.md
+│     ├── 0002-engine-independent.md
+│     ├── 0003-player-and-level-designer-modes.md
+│     ├── 0004-typescript-strict.md
+│     └── 0005-generator-separated-from-engine.md
 │
 ├── apps/
 ├── packages/
