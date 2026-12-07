@@ -70,5 +70,8 @@ nav:
       - Tasks: development/TASKS.md
 
   - ADR:
-      - Engine Independent: adr/0001-engine-independent.md
-      - TypeScript Strict: adr/0002-typescript-strict.md
+      - Brand Guidelines: adr/0001-design-guidelines.md
+      - Engine Independence: adr/0002-engine-independent.md
+      - Player and Level Designer Modes: adr/0003-player-and-level-designer-modes.md
+      - TypeScript Strict Mode: adr/0004-typescript-strict.md
+      - Generator Separation: adr/0005-generator-separated-from-engine.md

@@ -195,6 +195,14 @@ Possible files include:
 
 Documentation is considered part of the implementation.
 
+### Architecture Decision Records
+
+- Record each architectural decision in its own sequentially numbered Markdown file under
+  `docs/adr/` (for example, `0006-short-title.md`).
+- Keep `mkdocs.yml` navigation and the ADR listing in `STRUCTURE.md` synchronized with the files in
+  `docs/adr/`.
+- Do not create or restore a consolidated `docs/DECISIONS.md`; `docs/adr/` is the source of truth.
+
 ---
 
 # Milestones
